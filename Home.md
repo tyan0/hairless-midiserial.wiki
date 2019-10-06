@@ -6,7 +6,7 @@ Roland Sound Canvas seriese and YAMAHA MU seriese support controlling multi-port
 
 Hairless MIDI<->Serial Bridge assumes to be used with virtual MIDI ports.
 In Windows, you can use [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html) to create virtual MIDI ports.
-In OS X, use IAC Driver. MIDI Through port, such as `14:0 Midi Through` can be used for Linux.
+In OS X, use IAC Driver. For Linux, MIDI Through port, such as `14:0 Midi Through` can be used.
 
 The flow of the MIDI signal is as follows.
 
