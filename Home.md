@@ -14,3 +14,10 @@ The flow of the MIDI signal is as follows.
 
 ![image](https://user-images.githubusercontent.com/32232575/66263220-d2d52d00-e829-11e9-9085-da1e828cf21c.png)
 
+## Screenshots
+### Windows
+![image](https://user-images.githubusercontent.com/32232575/66263465-fd28e980-e82d-11e9-9077-8fb201099be8.png)
+### Linux
+![image](https://user-images.githubusercontent.com/32232575/66263418-7ecc4780-e82d-11e9-918f-cde062ffb0ed.png)
+### OS X
+(Not yet)
