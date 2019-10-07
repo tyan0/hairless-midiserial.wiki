@@ -23,6 +23,6 @@ The flow of the MIDI signal is as follows.
 ![image](https://user-images.githubusercontent.com/32232575/66263549-acb28b80-e82f-11e9-98b4-b37064d8ce5e.png)
 
 ## Downloads
-* [Windows v0.4 mod.5](https://github.com/tyan0/hairless-midiserial/wiki/files/hairless-midiserial-0.4-mod5-Windows.zip)
-* [OS X v0.4 mod.5](https://github.com/tyan0/hairless-midiserial/wiki/files/hairless-midiserial-0.4-mod5-MacOS.zip)
-* [Linux v0.4 mod.5](https://github.com/tyan0/hairless-midiserial/wiki/files/hairless-midiserial-0.4-mod5-linux.tgz)
+* [Windows (v0.4 mod.5)](https://github.com/tyan0/hairless-midiserial/wiki/files/hairless-midiserial-0.4-mod5-Windows.zip)
+* [OS X (v0.4 mod.5)](https://github.com/tyan0/hairless-midiserial/wiki/files/hairless-midiserial-0.4-mod5-MacOS.zip)
+* [Linux (v0.4 mod.5)](https://github.com/tyan0/hairless-midiserial/wiki/files/hairless-midiserial-0.4-mod5-linux.tgz)
