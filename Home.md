@@ -25,4 +25,5 @@ The flow of the MIDI signal is as follows.
 ## Downloads
 * [Windows (v0.4 mod.5)](https://github.com/tyan0/hairless-midiserial/releases/download/mod5/hairless-midiserial-0.4-mod5-Windows.zip)
 * [OS X (v0.4 mod.5)](https://github.com/tyan0/hairless-midiserial/releases/download/mod5/hairless-midiserial-0.4-mod5-MacOS.zip)
+* [Old Mac (v0.4 mod.5) \[ppc\]\[i386\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod5/hairless-midiserial-0.4-mod5-OldMac.zip)
 * [Linux (v0.4 mod.5)](https://github.com/tyan0/hairless-midiserial/releases/download/mod5/hairless-midiserial-0.4-mod5-Linux.tgz)
