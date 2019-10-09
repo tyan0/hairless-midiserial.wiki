@@ -23,7 +23,7 @@ The flow of the MIDI signal is as follows.
 ![image](https://user-images.githubusercontent.com/32232575/66263549-acb28b80-e82f-11e9-98b4-b37064d8ce5e.png)
 
 ## Downloads
-* [Windows (v0.4 mod.5)](https://github.com/tyan0/hairless-midiserial/releases/download/mod5/hairless-midiserial-0.4-mod5-Windows.zip)
-* [OS X (v0.4 mod.5)](https://github.com/tyan0/hairless-midiserial/releases/download/mod5/hairless-midiserial-0.4-mod5-MacOS.zip)
-* [Old Mac (v0.4 mod.5) \[ppc\]\[i386\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod5/hairless-midiserial-0.4-mod5-OldMac.zip)
-* [Linux (v0.4 mod.5)](https://github.com/tyan0/hairless-midiserial/releases/download/mod5/hairless-midiserial-0.4-mod5-Linux.tgz)
+* [Windows (v0.4 mod.6)](https://github.com/tyan0/hairless-midiserial/releases/download/mod6/hairless-midiserial-0.4-mod6-Windows.zip)
+* [OS X (v0.4 mod.6)](https://github.com/tyan0/hairless-midiserial/releases/download/mod6/hairless-midiserial-0.4-mod6-MacOS.zip)
+* [Old Mac (v0.4 mod.6) \[ppc\]\[i386\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod6/hairless-midiserial-0.4-mod6-OldMac.zip)
+* [Linux (v0.4 mod.6)](https://github.com/tyan0/hairless-midiserial/releases/download/mod6/hairless-midiserial-0.4-mod6-Linux.tgz)
