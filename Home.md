@@ -20,7 +20,7 @@ The flow of the MIDI signal is as follows.
 ### Linux
 ![image](https://user-images.githubusercontent.com/32232575/66263418-7ecc4780-e82d-11e9-918f-cde062ffb0ed.png)
 ### OS X
-![image](https://user-images.githubusercontent.com/32232575/66263549-acb28b80-e82f-11e9-98b4-b37064d8ce5e.png)
+![image](https://user-images.githubusercontent.com/32232575/66536424-de8d6000-eb57-11e9-91e2-22dd6ea378ac.png)
 
 ## Downloads
 * [Windows (v0.4 mod.6)](https://github.com/tyan0/hairless-midiserial/releases/download/mod6/hairless-midiserial-0.4-mod6-Windows.zip)
