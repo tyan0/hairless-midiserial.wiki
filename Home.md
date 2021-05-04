@@ -27,3 +27,4 @@ The flow of the MIDI signal is as follows.
 * [OS X (v0.4 mod.7)](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-MacOS.zip)
 * [Old Mac (v0.4 mod.7) \[ppc\]\[i386\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-OldMac.zip)
 * [Linux (v0.4 mod.7)](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-Linux.tgz)
+* [Old Linux (v0.4 mod.7) \[Debian wheezy\]\[Debian Jessie\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-OldLinux.tgz)
