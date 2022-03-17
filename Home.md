@@ -23,7 +23,7 @@ The flow of the MIDI signal is as follows.
 ![image](https://user-images.githubusercontent.com/32232575/66536424-de8d6000-eb57-11e9-91e2-22dd6ea378ac.png)
 
 ## Downloads
-* [Windows (v0.4 mod.7)](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-Windows.zip)
+* [Windows (v0.4 mod.7)](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-Windows.zip) (Revised 17 Mar. 2022, \[fix foreach issue\])
 * [OS X (v0.4 mod.7)](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-MacOS.zip)
 * [M1 Mac (v0.4 mod.7) \[arm64\] (not tested)](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-M1Mac.zip)
 * [Old Mac (v0.4 mod.7) \[ppc\]\[i386\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-OldMac.zip)
