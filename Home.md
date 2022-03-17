@@ -23,10 +23,10 @@ The flow of the MIDI signal is as follows.
 ![image](https://user-images.githubusercontent.com/32232575/66536424-de8d6000-eb57-11e9-91e2-22dd6ea378ac.png)
 
 ## Downloads
-* [Windows (v0.4 mod.7)](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-Windows.zip) Revised 17 Mar. 2022, (fix foreach issue)
-* [Windows XP (v0.4 mod.7)](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-WinXP.zip)
-* [OS X (v0.4 mod.7)](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-MacOS.zip)
-* [M1 Mac (v0.4 mod.7) \[arm64\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-M1Mac.zip) (not tested)
-* [Old Mac (v0.4 mod.7) \[ppc\]\[i386\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-OldMac.zip)
-* [Linux (v0.4 mod.7)](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-Linux.tgz) (not statically linked against Qt)
-* [Old Linux (v0.4 mod.7) \[Debian wheezy\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-OldLinux.tgz) (not statically linked against Qt)
+* [Windows (v0.4 mod.8)](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-Windows.zip) Revised 17 Mar. 2022, (fix foreach issue)
+* [Windows XP (v0.4 mod.8)](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-WinXP.zip)
+* [OS X (v0.4 mod.8)](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-MacOS.zip)
+* [M1 Mac (v0.4 mod.8) \[arm64\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-M1Mac.zip) (not tested)
+* [Old Mac (v0.4 mod.8) \[ppc\]\[i386\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-OldMac.zip)
+* [Linux (v0.4 mod.8)](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-Linux.tgz) (not statically linked against Qt)
+* [Old Linux (v0.4 mod.8) \[Debian wheezy\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod8/hairless-midiserial-0.4-mod8-OldLinux.tgz) (not statically linked against Qt)
