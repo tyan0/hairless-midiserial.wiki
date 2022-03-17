@@ -28,5 +28,5 @@ The flow of the MIDI signal is as follows.
 * [OS X (v0.4 mod.7)](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-MacOS.zip)
 * [M1 Mac (v0.4 mod.7) \[arm64\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-M1Mac.zip) (not tested)
 * [Old Mac (v0.4 mod.7) \[ppc\]\[i386\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-OldMac.zip)
-* [Linux (v0.4 mod.7)](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-Linux.tgz)
-* [Old Linux (v0.4 mod.7) \[Debian wheezy\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-OldLinux.tgz)
+* [Linux (v0.4 mod.7)](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-Linux.tgz) (not statically linked against Qt)
+* [Old Linux (v0.4 mod.7) \[Debian wheezy\]](https://github.com/tyan0/hairless-midiserial/releases/download/mod7/hairless-midiserial-0.4-mod7-OldLinux.tgz) (not statically linked against Qt)
